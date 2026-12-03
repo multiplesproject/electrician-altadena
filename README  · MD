@@ -1,0 +1,19 @@
+# electrician-altadena
+
+Single-page, SEO-optimized article targeting the keyword **new construction wiring altadena**.
+
+## Files
+- `index.html` : luxury, animated page (midnight navy + champagne gold), 1000+ words, semantic H1/H2/H3, FAQ, inline SVG images with descriptive alt text
+- `robots.txt` : allows all crawlers and points to the sitemap
+- `sitemap.xml` : lists the page URL
+- `README.md` : this file
+
+## Before going live
+1. Replace `YOUR-DOMAIN.com` in `robots.txt` and `sitemap.xml` with the real domain.
+2. Upload all files into the `electrician-altadena` folder (robots.txt and sitemap.xml normally sit in the site root).
+3. Submit the sitemap in Google Search Console.
+
+## Notes
+- The anchor text "Click Here" appears once, in the second paragraph of the article.
+- No phone number and no call button are used anywhere.
+- Images are inline SVG, so they load instantly with no external requests.
